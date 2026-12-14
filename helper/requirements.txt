@@ -1,0 +1,6 @@
+openvino>=2024.4.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+websockets>=13.0
+ultralytics>=8.3.0
+psutil>=6.0.0

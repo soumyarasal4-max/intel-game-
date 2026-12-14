@@ -1,0 +1,6 @@
+{
+  "name": "Lean Rider",
+  "description": "An on-device AI-powered endless scooter road-safety arcade game using webcam body-lean steering and adaptive hazards.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
